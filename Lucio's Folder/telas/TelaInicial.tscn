@@ -1,0 +1,141 @@
+[gd_scene load_steps=13 format=3 uid="uid://3spju1bmwho0"]
+
+[ext_resource type="Texture2D" uid="uid://dy808w03tp5gy" path="res://Cenas/NuvemTelaInicial.webp" id="1_5ebov"]
+[ext_resource type="Texture2D" uid="uid://ccewatases7o0" path="res://Personagens/Player.png" id="1_eu5th"]
+[ext_resource type="Texture2D" uid="uid://bsp5o2s77rmu6" path="res://Personagens/baseplataformaplanta-Photoroom.png" id="2_j5s48"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tx5dv"]
+atlas = ExtResource("2_j5s48")
+region = Rect2(0, 320, 640, 320)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_p77ap"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tx5dv")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1jke6"]
+atlas = ExtResource("1_eu5th")
+region = Rect2(0, 0, 32, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ebov"]
+atlas = ExtResource("1_eu5th")
+region = Rect2(32, 0, 32, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j5s48"]
+atlas = ExtResource("1_eu5th")
+region = Rect2(64, 0, 32, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_66251"]
+atlas = ExtResource("1_eu5th")
+region = Rect2(96, 0, 32, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q3c3x"]
+atlas = ExtResource("1_eu5th")
+region = Rect2(128, 0, 32, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tptjx"]
+atlas = ExtResource("1_eu5th")
+region = Rect2(160, 0, 32, 29)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tx5dv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1jke6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5ebov")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j5s48")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_66251")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q3c3x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tptjx")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 3.0
+offset_right = 1153.0
+offset_bottom = 653.0
+texture = ExtResource("1_5ebov")
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 492.0
+offset_top = 420.0
+offset_right = 636.0
+offset_bottom = 480.0
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 12.675
+anchor_top = 12.1
+anchor_right = 15.725
+anchor_bottom = 13.35
+offset_left = 21.0
+offset_top = -46.0
+offset_right = 13.9999
+offset_bottom = -46.0
+text = "Começar"
+
+[node name="Button2" type="Button" parent="."]
+layout_mode = 0
+offset_left = 492.0
+offset_top = 486.0
+offset_right = 638.0
+offset_bottom = 539.0
+
+[node name="Label2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 539.0
+offset_top = 502.0
+offset_right = 586.0
+offset_bottom = 525.0
+text = "Voltar"
+
+[node name="Label3" type="Label" parent="."]
+layout_mode = 0
+offset_left = 315.0
+offset_top = 40.0
+offset_right = 837.0
+offset_bottom = 87.0
+theme_override_colors/font_color = Color(0, 0, 1, 1)
+theme_override_colors/font_shadow_color = Color(0.00165825, 0.0976854, 0.501314, 1)
+theme_override_font_sizes/font_size = 25
+text = "Aventuras de Lúcio pelo Mundo Encantado "
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="."]
+position = Vector2(561, 297)
+scale = Vector2(0.61875, 0.617188)
+sprite_frames = SubResource("SpriteFrames_p77ap")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(562, 214)
+scale = Vector2(4.1875, 4.68534)
+sprite_frames = SubResource("SpriteFrames_tx5dv")
+autoplay = "default"

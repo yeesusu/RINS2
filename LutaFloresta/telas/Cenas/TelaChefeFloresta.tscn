@@ -1,0 +1,135 @@
+[gd_scene load_steps=12 format=3 uid="uid://bxe0xejywnte7"]
+
+[ext_resource type="Texture2D" uid="uid://ba1yrbt023j4g" path="res://Biomas/BatalhaFloresta.jpg" id="1_btij0"]
+[ext_resource type="Texture2D" uid="uid://c5fi65mt7v26k" path="res://Personagens/2Magos.png" id="2_o4j5p"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pi62y"]
+atlas = ExtResource("2_o4j5p")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ectly"]
+atlas = ExtResource("2_o4j5p")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_knros"]
+atlas = ExtResource("2_o4j5p")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oh4jq"]
+atlas = ExtResource("2_o4j5p")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_348rq"]
+atlas = ExtResource("2_o4j5p")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xhhru"]
+atlas = ExtResource("2_o4j5p")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d5bff"]
+atlas = ExtResource("2_o4j5p")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_usri5"]
+atlas = ExtResource("2_o4j5p")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7b4h3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pi62y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ectly")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_knros")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oh4jq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_348rq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xhhru")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d5bff")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_usri5")
+}],
+"loop": true,
+"name": &"new_animation",
+"speed": 10.0
+}]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 27.6
+anchor_bottom = 15.525
+texture = ExtResource("1_btij0")
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 489.0
+offset_top = 420.0
+offset_right = 633.0
+offset_bottom = 480.0
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 12.675
+anchor_top = 10.875
+anchor_right = 15.5
+anchor_bottom = 12.125
+offset_left = -2.0
+offset_top = -3.05176e-05
+offset_right = -6.10352e-05
+offset_bottom = -3.05176e-05
+text = "Iniciar Batalha
+"
+
+[node name="Button2" type="Button" parent="."]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 489.0
+offset_right = 634.0
+offset_bottom = 542.0
+
+[node name="Label2" type="Label" parent="."]
+layout_mode = 0
+offset_left = 535.0
+offset_top = 504.0
+offset_right = 582.0
+offset_bottom = 527.0
+text = "Voltar"
+
+[node name="Label3" type="Label" parent="."]
+layout_mode = 0
+offset_left = 481.0
+offset_top = 176.0
+offset_right = 676.0
+offset_bottom = 223.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "Mago da Adição"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(565, 320)
+scale = Vector2(2.65625, 2.65625)
+sprite_frames = SubResource("SpriteFrames_7b4h3")
+animation = &"new_animation"
+autoplay = "new_animation"
